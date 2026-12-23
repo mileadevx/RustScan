@@ -63,7 +63,7 @@ jobs:
           path: ${{ matrix.name }}.tar.gz
   build-deb:
     needs: [build-nix]
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     env:
       IN_PIPELINE: true
     steps:
