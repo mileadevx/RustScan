@@ -13,25 +13,25 @@ jobs:
         type: [ubuntu-x64, ubuntu-x86, armv7, aarch64]
         include:
           - type: ubuntu-x64
-            os: ubuntu-latest
+            os: self-hosted
             target: x86_64-unknown-linux-musl
             name: x86_64-linux-rustscan
             path: target/x86_64-unknown-linux-musl/release/rustscan
             pkg_config_path: /usr/lib/x86_64-linux-gnu/pkgconfig
           - type: ubuntu-x86
-            os: ubuntu-latest
+            os: self-hosted
             target: i686-unknown-linux-musl
             name: x86-linux-rustscan
             path: target/i686-unknown-linux-musl/release/rustscan
             pkg_config_path: /usr/lib/i686-linux-gnu/pkgconfig
           - type: armv7
-            os: ubuntu-latest
+            os: self-hosted
             target: armv7-unknown-linux-gnueabihf
             name: armv7-linux-rustscan
             path: target/armv7-unknown-linux-gnueabihf/release/rustscan
             pkg_config_path: /usr/lib/x86_64-linux-gnu/pkgconfig
           - type: aarch64
-            os: ubuntu-latest
+            os: self-hosted
             target: aarch64-unknown-linux-gnu
             name: aarch64-linux-rustscan
             path: target/aarch64-unknown-linux-gnu/release/rustscan
